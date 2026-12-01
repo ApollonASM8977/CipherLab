@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import axios from 'axios'
-import { Lock, Unlock, Copy, Check, RefreshCw, ChevronDown, ChevronUp, AlertCircle, Loader2, ArrowLeftRight, Key } from 'lucide-react'
+import { Lock, Unlock, Copy, Check, ChevronDown, ChevronUp, AlertCircle, Loader2, ArrowLeftRight, Key } from 'lucide-react'
 import { CipherDef, ProcessResult } from '../types'
 import StepsView from './StepsView'
 
