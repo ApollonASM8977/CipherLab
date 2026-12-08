@@ -9,6 +9,8 @@
 ![License](https://img.shields.io/badge/License-Proprietary-red)
 ![Ciphers](https://img.shields.io/badge/Ciphers-16-green)
 
+![CipherLab — terminal-style cryptography toolkit with step-by-step traces](docs/screenshot.png)
+
 ---
 
 ## What is CipherLab?
